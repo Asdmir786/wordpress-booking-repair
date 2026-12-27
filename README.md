@@ -2,6 +2,8 @@
 
 A venue can miss a reservation even when its site confirms the request. This interactive case study by Asmir Alam recreates that WordPress workflow and shows how a corrected email configuration restored staff notifications.
 
+[Open the live case study](https://sablefern-house.vercel.app/)
+
 ![The Sablefern House case study showing the failed email before the repair](docs/case-study.png)
 
 ## What changed
