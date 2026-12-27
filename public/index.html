@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A WordPress case study showing how Asmir Alam restored staff email notifications for saved reservation requests.">
+  <meta name="theme-color" content="#f6f3ea">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Restoring reservation emails · Sablefern House">
+  <meta property="og:description" content="See the failed staff notification, the WordPress repair, and the recorded inbox receipt in an interactive Before/After case study.">
+  <meta property="og:site_name" content="Sablefern House">
+  <title>Restoring reservation emails | Sablefern House · Asmir Alam</title>
+  <link rel="stylesheet" href="./case-study.css">
+  <script src="./comparison.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap site-header-inner">
+      <a class="brand" href="./" aria-label="Sablefern House case study">Sablefern <i>House</i></a>
+      <span>Asmir Alam</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="case-title">
+      <div class="intro-copy">
+        <h1 id="case-title">Restoring reservation emails</h1>
+        <p>A venue can miss a reservation even when its website says “Request received.” In this recreated WordPress workflow, I corrected the email configuration and verified that a new request reached the staff inbox.</p>
+        <a class="intro-link" href="#comparison">See the before and after <span aria-hidden="true">↓</span></a>
+      </div>
+      <img src="./house-exterior.webp" alt="The garden and entrance at Sablefern House" width="1536" height="1024" fetchpriority="high">
+    </section>
+
+    <section class="comparison" id="comparison" aria-labelledby="comparison-title">
+      <header class="comparison-header">
+        <h2 id="comparison-title">Reservation email delivery</h2>
+        <div class="switcher" role="group" aria-label="Reservation email comparison" hidden>
+          <button type="button" aria-pressed="true" aria-controls="before" data-mode="before">Before</button>
+          <button type="button" aria-pressed="false" aria-controls="after" data-mode="after">After</button>
+        </div>
+      </header>
+      <p class="sr-only" role="status" id="comparison-status"></p>
+
+      <article class="result before" id="before" aria-labelledby="before-title">
+        <div class="result-summary">
+          <span class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h6M4 7l8 6 8-6m-5 8 5 5m0-5-5 5"/></svg></span>
+          <div>
+            <h3 id="before-title">Request saved. Staff email failed.</h3>
+            <p>WordPress saved the request and showed the guest a confirmation. The mailer tried to use an unavailable port, so the staff inbox received no notification.</p>
+          </div>
+        </div>
+        <dl class="evidence">
+          <div><dt>Saved request</dt><dd><code>SF-23CEC3BFA1E6</code></dd></div>
+          <div><dt>Staff inbox</dt><dd>No matching email</dd></div>
+        </dl>
+      </article>
+
+      <article class="result after" id="after" aria-labelledby="after-title">
+        <div class="result-summary">
+          <span class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h6M4 7l8 6 8-6m-6 10 2.5 2.5L21 15"/></svg></span>
+          <div>
+            <h3 id="after-title">Request saved. Staff email received.</h3>
+            <p>I corrected the mailer’s port setting and submitted a new request. The email arrived with the same reference as the saved WordPress record.</p>
+          </div>
+        </div>
+        <dl class="evidence">
+          <div><dt>Saved request</dt><dd><code>SF-8047CEEA9A80</code></dd></div>
+          <div><dt>Staff inbox</dt><dd>Matching email received</dd></div>
+        </dl>
+        <details class="receipt">
+          <summary>View recorded receipt</summary>
+          <dl>
+            <div><dt>Subject</dt><dd>Sablefern House reservation SF-8047CEEA9A80</dd></div>
+            <div><dt>Received</dt><dd><time datetime="2026-12-27T17:16:23.164Z">27 Dec 2026, 17:16 UTC</time></dd></div>
+          </dl>
+        </details>
+      </article>
+      <p class="context">Recorded outcomes from a recreated workflow for a fictional venue.</p>
+    </section>
+  </main>
+</body>
+</html>
