@@ -133,7 +133,7 @@
     if (motion.matches) return;
     const distance = wrap.offsetHeight - hero.offsetHeight;
     if (distance <= 0) return;
-    const y = -wrap.getBoundingClientRect().top;
+    const y = (navigation?.offsetHeight ?? 0) - wrap.getBoundingClientRect().top;
     if (y >= -window.innerHeight && y <= distance + hero.offsetHeight) {
       const progress = Math.max(0, Math.min(1, y / distance));
       rail.style.setProperty("--progress", String(progress));
